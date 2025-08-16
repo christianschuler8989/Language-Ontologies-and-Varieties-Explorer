@@ -38,6 +38,9 @@ For human annotators, this could be specific publications, databases, or persona
 - [X] Decide on name/title
 - [X] Move local prototype to github.io
 - [ ] Finalize descriptions inside the README
+- [ ] Improve automatic parsing
+  - [ ] Numbers in response-json structures, such as "20_000_000" → "20000000"
+  - [ ] Consistent value in response-json structures, such as "true" → "yes" & "false" → "no"
 - [ ] Concretize data
   - [ ] Normalise feature expressions
   - [ ] Derive festure importance
@@ -46,7 +49,6 @@ For human annotators, this could be specific publications, databases, or persona
   - [ ] Allow language selection
   - [ ] Allow feature selection
   - [ ] Views grouped by annotator-agreements
-  - [ ] 
 - [ ] Confidence
   - [ ] Plot feature expressions
   - [ ] Calculate annotator agreements
